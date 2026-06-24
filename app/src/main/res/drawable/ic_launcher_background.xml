@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Warm-blue brand gradient -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="6" android:startY="0"
+                android:endX="102" android:endY="108"
+                android:startColor="#FF47668F"
+                android:endColor="#FF263D59" />
+        </aapt:attr>
+    </path>
+
+    <!-- Coral warmth in the lower-right (brand tertiary), very subtle -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="94" android:centerY="100"
+                android:gradientRadius="72"
+                android:startColor="#3AC36A4E"
+                android:endColor="#00C36A4E" />
+        </aapt:attr>
+    </path>
+
+    <!-- Top-left light sheen -->
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="radial"
+                android:centerX="20" android:centerY="16"
+                android:gradientRadius="82"
+                android:startColor="#26FFFFFF"
+                android:endColor="#00FFFFFF" />
+        </aapt:attr>
+    </path>
+
+    <!-- Concentric rings echoing the signal mark (subtle depth) -->
+    <path
+        android:pathData="M54,63 m-42,0 a42,42 0 1 0 84,0 a42,42 0 1 0 -84,0 z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.06"
+        android:strokeWidth="1.6" />
+    <path
+        android:pathData="M54,63 m-53,0 a53,53 0 1 0 106,0 a53,53 0 1 0 -106,0 z"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeAlpha="0.05"
+        android:strokeWidth="1.6" />
+
+    <!-- Faint network node-grid -->
+    <path android:fillColor="#1FFFFFFF" android:pathData="M16,22 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0 z" />
+    <path android:fillColor="#1FFFFFFF" android:pathData="M34,13 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0 z" />
+    <path android:fillColor="#1FFFFFFF" android:pathData="M90,28 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0 z" />
+    <path android:fillColor="#1FFFFFFF" android:pathData="M12,48 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0 z" />
+    <path android:fillColor="#1FFFFFFF" android:pathData="M96,72 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0 z" />
+    <path android:fillColor="#1FFFFFFF" android:pathData="M20,88 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0 z" />
+    <path android:fillColor="#1FFFFFFF" android:pathData="M50,98 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0 z" />
+    <path android:fillColor="#1FFFFFFF" android:pathData="M82,94 m-1.6,0 a1.6,1.6 0 1 0 3.2,0 a1.6,1.6 0 1 0 -3.2,0 z" />
+</vector>

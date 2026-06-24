@@ -1,0 +1,39 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Broadcast arcs (signal), single color so this layer doubles as <monochrome> -->
+    <path
+        android:pathData="M26.5,47 A32,32 0 0 1 81.5,47"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M35,52 A22,22 0 0 1 73,52"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+    <path
+        android:pathData="M43.5,57 A12,12 0 0 1 64.5,57"
+        android:fillColor="#00000000"
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="6"
+        android:strokeLineCap="round" />
+
+    <!-- Central node -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,63 m-5.5,0 a5.5,5.5 0 1 0 11,0 a5.5,5.5 0 1 0 -11,0 z" />
+
+    <!-- Subtle detail: signal endpoint nodes at the outer arc tips -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M26.5,47 m-2.6,0 a2.6,2.6 0 1 0 5.2,0 a2.6,2.6 0 1 0 -5.2,0 z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M81.5,47 m-2.6,0 a2.6,2.6 0 1 0 5.2,0 a2.6,2.6 0 1 0 -5.2,0 z" />
+</vector>

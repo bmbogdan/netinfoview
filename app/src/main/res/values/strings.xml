@@ -1,0 +1,133 @@
+<resources>
+    <string name="app_name">NetInfoView</string>
+
+    <!-- App titles and actions -->
+    <string name="title_network_info">NetInfoView</string>
+    <string name="action_refresh">Refresh</string>
+    <string name="action_toggle_light_theme">Light theme</string>
+    <string name="action_toggle_dark_theme">Dark theme</string>
+    <string name="action_share">Share</string>
+    <string name="share_chooser_title">Share network info</string>
+
+    <!-- Status and connectivity -->
+    <string name="status_online">You’re online</string>
+    <string name="status_offline">You’re offline</string>
+    <string name="connected_label_connected">Connected</string>
+    <string name="connected_label_offline">Offline</string>
+    <string name="transport_none">No active transport</string>
+
+    <!-- Badges -->
+    <string name="badge_vpn">VPN</string>
+    <string name="badge_metered">Metered</string>
+    <string name="badge_unmetered">Unmetered</string>
+    <string name="badge_unknown">Unknown</string>
+    <string name="badge_captive_portal">Captive portal</string>
+
+    <!-- Sections and labels -->
+    <string name="section_transports">Transports</string>
+    <string name="section_bandwidth">Bandwidth (approx)</string>
+    <string name="section_wifi_security">Wi‑Fi Security</string>
+    <string name="label_down">Down</string>
+    <string name="label_up">Up</string>
+    <string name="label_ssid">SSID</string>
+    <string name="label_security">Security</string>
+    <string name="label_encryption">Encryption</string>
+    <string name="section_ip_addresses">IP Addresses</string>
+    <string name="filter_ipv4">IPv4</string>
+    <string name="filter_ipv6">IPv6</string>
+    <string name="empty_addresses_for_filters">No addresses for selected filters</string>
+
+    <!-- A11y and messages -->
+    <string name="content_description_copy_ip">Copy %1$s</string>
+    <string name="snackbar_copied_ip">Copied %1$s</string>
+    <string name="snackbar_refreshed">Refreshed</string>
+
+    <!-- Share text -->
+    <string name="share_status">Status: %1$s</string>
+    <string name="share_transports">Transports: %1$s</string>
+    <string name="share_vpn">VPN: %1$s</string>
+    <string name="share_metered">Metered: %1$s</string>
+    <string name="share_down_up">Down: %1$s  Up: %2$s</string>
+    <string name="share_ips_header">IPs:</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Speed gauge labels -->
+    <string name="speed_down_label">Down: %1$s</string>
+    <string name="speed_up_label">Up: %1$s</string>
+
+    <!-- Units and symbols -->
+    <string name="dash">—</string>
+    <string name="unit_gbps">Gbps</string>
+    <string name="unit_mbps">Mbps</string>
+    <string name="unit_kbps">kbps</string>
+
+    <!-- Values -->
+    <string name="value_unknown">Unknown</string>
+    <string name="value_none">None</string>
+    <string name="value_hidden">Hidden</string>
+
+    <!-- Location permission -->
+    <string name="permission_location_title">Allow location to show Wi‑Fi details</string>
+    <string name="permission_location_message">To display your Wi‑Fi SSID and security type on Android 10+, the app needs Location permission.</string>
+    <string name="action_grant">Grant</string>
+    <string name="action_not_now">Not now</string>
+
+    <!-- Ping tool -->
+    <string name="section_ping_tool">Quick Ping</string>
+    <string name="ping_host_hint">Host e.g. example.com or 1.1.1.1</string>
+    <string name="action_ping">Ping</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="ping_running">Pinging…</string>
+    <string name="ping_suggestions">Suggestions</string>
+    <string name="ping_label_resolved_ip">Resolved</string>
+    <string name="ping_label_transmitted">Tx</string>
+    <string name="ping_label_received">Rx</string>
+    <string name="ping_label_loss">Loss</string>
+    <string name="ping_label_latency">Latency</string>
+    <string name="ping_latency_values">min %1$.1f ms • avg %2$.1f ms • max %3$.1f ms</string>
+    <string name="content_description_copy_ping">Copy ping output</string>
+    <string name="snackbar_copied">Copied</string>
+    <string name="content_description_ping_ip">Ping %1$s</string>
+    <string name="snackbar_ping_host_set">Host set to %1$s</string>
+
+    <!-- Navigation labels -->
+    <string name="nav_info">Info</string>
+    <string name="nav_ping">Ping</string>
+    <string name="nav_trace">Trace</string>
+    <string name="nav_dns">DNS</string>
+    <string name="nav_about">About</string>
+
+    <!-- DNS diagnostics -->
+    <string name="section_dns_diag">DNS Diagnostics</string>
+    <string name="dns_label_current">Current DNS servers</string>
+    <string name="dns_label_query_host">Domain to query</string>
+    <string name="dns_hint_query_host">e.g., example.com</string>
+    <string name="dns_label_custom_server">Custom DNS server</string>
+    <string name="dns_hint_custom_server">e.g., 1.1.1.1</string>
+    <string name="action_dns_test_system">Test with system DNS</string>
+    <string name="action_dns_test_custom">Test with custom DNS</string>
+    <string name="dns_duration_ms">Duration: %1$d ms</string>
+    <string name="dns_answers">Answers</string>
+    <string name="dns_error">Error</string>
+    <string name="dns_popular">Popular DNS</string>
+    <string name="content_description_copy_dns">Copy DNS results</string>
+
+    <!-- Traceroute -->
+    <string name="section_traceroute">Traceroute</string>
+    <string name="traceroute_host_hint">Host e.g. example.com or 8.8.8.8</string>
+    <string name="action_trace">Trace</string>
+    <string name="traceroute_running">Tracing…</string>
+    <string name="traceroute_hops">Hops</string>
+    <string name="traceroute_reached">Reached destination</string>
+    <string name="traceroute_unreached">Destination not reached</string>
+    <string name="content_description_copy_trace">Copy traceroute output</string>
+    <string name="content_description_trace_ip">Trace %1$s</string>
+    <string name="snackbar_trace_host_set">Trace host set to %1$s</string>
+
+    <!-- About -->
+    <string name="about_title">About NetInfoView</string>
+    <string name="about_description">NetInfoView helps you understand your connection at a glance and troubleshoot quickly with built‑in Ping, Traceroute, and DNS tools.</string>
+    <string name="about_rate">Rate on Google Play</string>
+    <string name="about_version">Version</string>
+</resources>
